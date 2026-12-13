@@ -55,6 +55,34 @@
 
   const human = () => navigator.webdriver !== true;
 
+  function cookie(name) {
+    const m = document.cookie.match(new RegExp('(?:^|;\\s*)' + name + '=([^;]*)'));
+    return m ? decodeURIComponent(m[1]) : '';
+  }
+
+  // GA browser id for the server-side purchase event: "ga-<rand>-<ts>[-s<sessionId>]" (Stripe allows letters,
+  // digits, dashes and underscores). The order system turns it back into the GA client_id after payment, so the
+  // sale is credited to the same visitor and traffic source in this site's own property.
+  function gaRef() {
+    const m = cookie('_ga').match(/^GA\d\.\d+\.(\d+)\.(\d+)$/);
+    if (!m) return '';
+    let ref = 'ga-' + m[1] + '-' + m[2];
+    const g = cookie('_ga_MXYP3K1NYR');
+    const sm = g.match(/^GS1\.\d+\.(\d+)\./) || g.match(/^GS2\.\d+\.s(\d+)/);
+    if (sm) ref += '-s' + sm[1];
+    return ref;
+  }
+
+  function tagStripeLink(link, url) {
+    try {
+      if (url.searchParams.has('client_reference_id')) return;
+      const ref = gaRef();
+      if (!ref) return;
+      url.searchParams.set('client_reference_id', ref);
+      link.href = url.href;
+    } catch (e) {}
+  }
+
   // Product page view (GA4 ecommerce view_item)
   const prod = pageProduct();
   const pageSlug = slugFrom(document.body || document.documentElement);
@@ -95,6 +123,7 @@
         if (value != null) { co.value = value; co.currency = 'USD'; }
         send('begin_checkout', co);
       }
+      tagStripeLink(link, url);
     } else {
       send('etsy_click', params);
     }
