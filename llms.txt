@@ -1,0 +1,25 @@
+# SpoonfulOfCalmStudio
+
+> Original OBS stream layouts and overlay packs by SpoonfulOfCalmStudio, a small US-based studio run by Ricardo Harris. Every product is a digital file with secure Stripe checkout and Instant Access; nothing is shipped.
+
+Site: https://spoonfulofcalm.com/
+Contact: 1spoonfulofcalm@gmail.com
+Catalog: 467 stream layouts.
+
+## Collections
+- [Neon](https://spoonfulofcalm.com/c/neon/)
+- [Animated](https://spoonfulofcalm.com/c/animated/)
+- [Cozy & aesthetic](https://spoonfulofcalm.com/c/cozy/)
+- [Fantasy & sci-fi](https://spoonfulofcalm.com/c/fantasy/)
+- [Alerts & sounds](https://spoonfulofcalm.com/c/alerts-sounds/)
+- [Webcam frames](https://spoonfulofcalm.com/c/webcam-frames/)
+- [Duo & multi-cam](https://spoonfulofcalm.com/c/multi-cam/)
+- [Vertical](https://spoonfulofcalm.com/c/vertical/)
+- [Bundles](https://spoonfulofcalm.com/c/bundles/)
+
+## Help
+- [Instant Access & delivery](https://spoonfulofcalm.com/delivery/)
+- [Refunds & returns](https://spoonfulofcalm.com/returns/)
+- [Terms & license](https://spoonfulofcalm.com/terms/)
+- [Setup guides](https://spoonfulofcalm.com/guides/)
+- [Contact](https://spoonfulofcalm.com/contact/)
