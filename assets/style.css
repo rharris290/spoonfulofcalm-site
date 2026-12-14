@@ -60,3 +60,12 @@ details{background:var(--bg2);border:1px solid var(--line);border-radius:14px;pa
 .files{list-style:none;padding:0}.files li{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;padding:.5rem 0;border-bottom:1px solid rgba(127,127,160,.25)}.files li span{flex:1}
 .biz{list-style:none;padding:0}.biz li{margin:.3rem 0}.list li{margin:.9rem 0}#sq{width:100%;padding:.8rem 1rem;font-size:1.05rem;border-radius:10px;border:1px solid rgba(127,127,160,.5)}
 .crumbs a{text-decoration:none}.small{font-size:.85rem}
+
+/* Kit signup band */
+.su{margin:48px auto 0}.su-in{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;background:radial-gradient(120% 140% at 0% 0%,rgba(240,166,184,.16),transparent 55%),radial-gradient(120% 140% at 100% 100%,rgba(143,227,240,.12),transparent 55%),var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 32px}
+.su-kick{display:inline-block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cy);font-weight:700;margin-bottom:6px}.su h2{font-size:1.5rem;margin:0 0 .3em}.su p{margin:0}
+.su-form{display:flex;flex-wrap:wrap;gap:10px}.su-form input[type=email]{flex:1 1 220px;min-width:0;background:var(--bg2);border:1px solid var(--line);color:var(--tx);border-radius:999px;padding:.75em 1.2em;font:inherit}.su-form input[type=email]:focus{outline:2px solid var(--rose);outline-offset:1px}
+.su-form .btn{cursor:pointer;font:inherit;font-weight:700}.su-form .btn[disabled]{opacity:.6;cursor:wait}.su-note{flex-basis:100%;font-size:.82rem;color:var(--mu)}
+.su-ok,.su-err{display:none;flex-basis:100%;margin:0;font-weight:600}.su-ok{color:var(--sage)}.su-err{color:var(--rose)}
+.su-form.done input,.su-form.done .btn,.su-form.done .su-note{display:none}.su-form.done .su-ok{display:block}.su-form.err .su-err{display:block}
+@media(max-width:760px){.su-in{grid-template-columns:1fr;padding:24px 20px}}
