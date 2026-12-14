@@ -69,3 +69,4 @@ details{background:var(--bg2);border:1px solid var(--line);border-radius:14px;pa
 .su-ok,.su-err{display:none;flex-basis:100%;margin:0;font-weight:600}.su-ok{color:var(--sage)}.su-err{color:var(--rose)}
 .su-form.done input,.su-form.done .btn,.su-form.done .su-note{display:none}.su-form.done .su-ok{display:block}.su-form.err .su-err{display:block}
 @media(max-width:760px){.su-in{grid-template-columns:1fr;padding:24px 20px}}
+.su-guard{flex-basis:100%}.su-guard p{margin:0 0 8px;font-weight:600}.su-guard iframe{width:100%;max-width:420px;height:520px;border:0;border-radius:12px;background:#fff}.su-form.guard input,.su-form.guard .btn,.su-form.guard .su-note{display:none}
